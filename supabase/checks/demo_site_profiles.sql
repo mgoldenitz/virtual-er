@@ -2,6 +2,8 @@
 -- Shows, for each site and each hour of today's Toronto date, the load the
 -- demo simulator uses, the number of waiting visits it aims for, and the
 -- recall gaps in minutes. Uses the same numbers as simulate_demo_tick().
+-- Since 20261206000000_demo_realism.sql the gaps shown are averages: each run
+-- uses 50% to 150% of them (supabase/checks/demo_realism.sql).
 with d as (
   select (now() at time zone 'America/Toronto')::date as day
 ),
