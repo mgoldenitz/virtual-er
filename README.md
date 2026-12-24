@@ -37,6 +37,14 @@ Accessibility features:
 - An offline banner shows when the phone loses its connection.
 - Pages reflow on a small phone, without sideways scrolling.
 
+## Project risks and app features
+
+The group's project plan has a risk register with 11 threats and 3 opportunities. Three of the threats are about patients, and the app has a feature for each one:
+
+- Patients miss the call back or do not return on time: patients who wait off-site are asked to tap "I'm still here" every 30 minutes, and staff can follow up when a patient does not reply.
+- A patient's condition gets worse while they wait off-site: every patient screen tells them to call 911 or come back to the emergency department.
+- Language barriers keep patients from using the app: the patient screens are in five languages. Four of the translations still wait for a check by a fluent speaker.
+
 ## Safety rules
 
 These rules come from SPEC.md. They always apply.
@@ -71,7 +79,7 @@ The footer on every page says the app is a concept prototype, not affiliated wit
 
 Run these in the project folder. Each one is a script in package.json.
 
-- `npm test` runs the unit tests with Vitest. There are 1017 unit tests. The output lines that matter are the "Test Files" and "Tests" lines.
+- `npm test` runs the unit tests with Vitest. There are 1022 unit tests. The output lines that matter are the "Test Files" and "Tests" lines.
 - `npm run lint` checks the code with ESLint. A clean run prints nothing.
 - `npm run build` makes the production version of the app. It stops with an error if the build fails.
 - `npm run e2e` runs 39 end-to-end tests with Playwright. The tests open the app at phone size (390 by 844) and at laptop size. They start their own server on port 3100, and they need the E2E_ settings in `.env.local`.
