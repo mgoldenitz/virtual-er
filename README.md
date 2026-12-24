@@ -1,12 +1,14 @@
-<a href="https://virtual-er-izpf.vercel.app"><img src=".github/readme/logo.svg" alt="WaitWell: open the app" height="48"></a>
+<a href="https://waitwell-er.vercel.app"><img src=".github/readme/logo.svg" alt="WaitWell: open the app" height="48"></a>
 
 # WaitWell: A virtual ER waiting room
 
-Try it: [waitwell-er.vercel.app](https://virtual-er-izpf.vercel.app) (demo data only).
+Try it: [waitwell-er.vercel.app](https://waitwell-er.vercel.app) (demo data only).
 
 WaitWell is a concept prototype. It shows how a hospital emergency department could let some patients wait off-site after triage. Triage is the first check a nurse does when a patient arrives. Patients who are experiencing a minor health concern, rated CTAS level 4 or 5 (the Canadian Triage and Acuity Scale), can go home or wait elsewhere. They follow their place in line on their phone. When staff are ready, they recall the patient, and the patient comes back to the hospital.
 
 This is a concept prototype. It uses synthetic patient and demo data. It connects to no hospital system. It is not for real patients, and it is not affiliated with any hospital.
+
+The idea comes from a five-person group project in MGMT51463, Project and Performance Management, at Sheridan College (Fall 2026). The group wrote the project plan. I designed and built this app myself, with Claude Code.
 
 ## What it does
 
